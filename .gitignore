@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+backend/.venv/
+backend/db.sqlite3
+backend/staticfiles/
+.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Compiled frontend (rebuild with scripts/build.ps1); remove this line to commit the bundle
+backend/static/frontend/
